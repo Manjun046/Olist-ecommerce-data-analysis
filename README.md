@@ -1,6 +1,21 @@
 # Olist E-Commerce Data Analysis
 
 End-to-end analytics project on the Brazilian Olist marketplace dataset using **Python, SQL (Google BigQuery) and Tableau Public**. It goes from raw data cleaning to executive dashboards, and ends with a statistical test of a business question: **do late deliveries hurt customer satisfaction?**
+## Executive BI Layer — Power BI & Tableau Public
+
+Both dashboards connect directly to the same **Google BigQuery star schema** (`v_fact_orders_pbi` + 5 dimension tables) and reconcile to identical metrics across **95,824 reviewed orders** (`6.77%` late delivery rate, `-2.02★` rating penalty, and `2.99%` non-delivered records filtered).
+
+### Power BI Executive Dashboard (Primary Showcase)
+* **Data Modeling & DAX:** Star-schema dimensional model in BigQuery paired with a dedicated `_measures` table (18 DAX measures covering date-level SLA compliance, `≥ 500` order bottleneck rank filtering, and at-risk late GMV).
+* **Page 1 — Executive SLA Impact:** Quantifies the `4.29★` to `2.27★` rating drop and the `9.23%` to `62.36%` surge in `1–2` star detractor reviews.
+* **Page 2 — Geographic & Category Bottlenecks:** Isolates **21 high-volume states** and **29 product categories** (`≥ 500` orders), contrasting optimized hubs (`SP` `<5%` late) against Northeast corridors (`MA`, `CE`, `AL`, `BA`) and top bottleneck categories (`office furniture`, `baby` at `8.05%`).
+* **Page 3 — Governance & Strategic Upside:** Reconciles raw warehouse volume (`99,441` orders) to the reviewed cohort (`95,824`), summarizes `SciPy` Mann-Whitney *U* ($p < 0.001$) and `Statsmodels` fixed-effects regression (`-1.99★`) proof, and outlines SLA recovery actions protecting **985.92K** in at-risk GMV.
+
+| 1. Executive SLA Impact | 2. Geographic & Category Bottlenecks | 3. Governance & Strategic Upside |
+| :---: | :---: | :---: |
+| ![Executive SLA Impact](powerbi/screenshots/01_executive_sla_impact.png) | ![Geographic & Category Bottlenecks](powerbi/screenshots/02_geographic_category_bottlenecks.png) | ![Governance & Strategic Upside](powerbi/screenshots/03_governance_strategic_upside.png) |
+
+> **Downloadable Workbook:** [`powerbi/olist_sla_executive_dashboard.pbix`](powerbi/olist_sla_executive_dashboard.pbix)
 
 **[View the interactive Tableau dashboard](https://public.tableau.com/views/OlistExecutiveDashboard_17840465623420/OlistE-CommerceSalesOperationsDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
