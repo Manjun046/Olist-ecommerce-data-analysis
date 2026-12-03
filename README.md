@@ -1,6 +1,6 @@
 # Olist E-Commerce Data Analysis
 
-End-to-end analytics project on the Brazilian Olist marketplace dataset using **Python, SQL (Google BigQuery) and Tableau Public**. It goes from raw data cleaning to executive dashboards, and ends with a statistical test of a business question: **do late deliveries hurt customer satisfaction?**
+End-to-end analytics project on the Brazilian Olist marketplace dataset using **Python, SQL (Google BigQuery), Tableau Public and Power BI**. It goes from raw data cleaning to executive dashboards, and ends with a statistical test of a business question: **do late deliveries hurt customer satisfaction?**
 ## Executive BI Layer — Power BI & Tableau Public
 
 Both dashboards connect directly to the same **Google BigQuery star schema** (`v_fact_orders_pbi` + 5 dimension tables) and reconcile to identical metrics across **95,824 reviewed orders** (`6.77%` late delivery rate, `-2.02★` rating penalty, and `2.99%` non-delivered records filtered).
